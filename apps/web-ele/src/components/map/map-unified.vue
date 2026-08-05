@@ -573,7 +573,7 @@ watch(
     <Loading
       :spinning="loading"
       text="正在加载地图..."
-      class="absolute inset-0"
+      class="pointer-events-none absolute inset-0"
     >
       <template #icon>
         <IconifyIcon
